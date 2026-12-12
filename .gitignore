@@ -1,0 +1,33 @@
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow-data/
+mlflow.db
+
+# Ignore dataset files but allow DVC metadata
+/data/*
+!/data/*.dvc
+!/data/.gitignore
+
+# Models
+/models/
+
+# Application
+pgdata/
+app.db
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+tfplan
+.terraform.lock.hcl
